@@ -1,7 +1,7 @@
 # 🍔 Pipeline ETL & Inteligencia de Mercado — Food Delivery
 
 Trabajo Práctico Integrador del módulo **Python para Análisis de Datos (ETL en Databricks)** — Data Academy Latam.
-**Instructor:** Ing. Christian Condori · **Autor:** [Quispe Huauquisto, Brandon Raul]
+**Instructor:** Ing. Christian Condori · **Autor:** Quispe Huauquisto, Brandon Raul
 
 ---
 
